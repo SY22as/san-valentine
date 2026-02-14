@@ -1,7 +1,7 @@
 body {
     margin: 0;
     font-family: 'Arial', sans-serif;
-    background: linear-gradient(135deg, #ff9eb5, #ff4d6d);
+    background: linear-gradient(135deg, #ff9efd, #ff4df0);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -49,7 +49,7 @@ button {
 }
 
 #yesBtn {
-    background-color: #ff4d6d;
+    background-color: #d244cd;
     color: white;
 }
 

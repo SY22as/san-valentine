@@ -1,20 +1,26 @@
 const noBtn = document.getElementById("noBtn");
 const yesBtn = document.getElementById("yesBtn");
 const message = document.getElementById("message");
+let timer; // para controlar el temporizador
 
-noBtn.addEventListener("mouseover", () => {
-    const x = Math.random() * (window.innerWidth - 100);
-    const y = Math.random() * (window.innerHeight - 100);
+noBtn.addEventListener("click", () => {
+    message.innerHTML = "Creo que te equivocaste, querías poner que sí. Inténtalo de nuevo ❤️";
+    message.classList.remove("hidden");
 
-    noBtn.style.position = "absolute";
-    noBtn.style.left = x + "px";
-    noBtn.style.top = y + "px";
+    // limpiar temporizador previo si lo hubiera
+    clearTimeout(timer);
+
+    // ocultar mensaje después de 5 segundos
+    timer = setTimeout(() => {
+        message.classList.add("hidden");
+    }, 3000);
 });
 
 yesBtn.addEventListener("click", () => {
+    message.innerHTML = "¡Me haces la persona más feliz del mundo!, Nos vemos a las 12:30 Te amo ❤️✨";
     message.classList.remove("hidden");
 
-    // pequeña animación de corazones
+    // animación de corazones
     for (let i = 0; i < 20; i++) {
         const heart = document.createElement("div");
         heart.innerHTML = "💖";
