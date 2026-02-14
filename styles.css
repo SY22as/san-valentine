@@ -1,0 +1,86 @@
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #ff9eb5, #ff4d6d);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    text-align: center;
+    background: #ffffffcc;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 0 25px rgba(0,0,0,0.25);
+    width: 90%;
+    max-width: 500px;
+}
+
+.title {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.main-img {
+    width: 230px;
+    margin: 15px 0;
+    border-radius: 20px;
+}
+
+.question {
+    font-size: 1.8rem;
+    margin-top: 10px;
+}
+
+.buttons {
+    margin-top: 20px;
+}
+
+button {
+    padding: 15px 32px;
+    margin: 10px;
+    font-size: 1.3rem;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#yesBtn {
+    background-color: #ff4d6d;
+    color: white;
+}
+
+#noBtn {
+    background-color: #444;
+    color: white;
+    position: relative;
+}
+
+.hidden {
+    display: none;
+}
+
+#message {
+    margin-top: 25px;
+    font-size: 1.8rem;
+    color: #d40037;
+}
+
+
+.heart {
+    position: fixed;
+    top: -10px;
+    font-size: 2rem;
+    animation-name: fall;
+    animation-timing-function: linear;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh);
+        opacity: 0;
+    }
+}
